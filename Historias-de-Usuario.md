@@ -14,15 +14,15 @@
 
 8. Yo como jugador quiero que las oleadas se dividan en grupos.
 
-9.Yo como jugador quiero que tengan una velocidad de recarga de uno a cien. 
+9. Yo como jugador quiero que tengan una velocidad de recarga de uno a cien. 
 
-10.Yo como jugador quiero que los dragones tengan edades entre uno a 1000 años. 
+10. Yo como jugador quiero que los dragones tengan edades entre uno a 1000 años. 
 
-11.Yo como jugador quiero los dragones tengan resistencia en diferentes niveles.
+11. Yo como jugador quiero los dragones tengan resistencia en diferentes niveles.
  
-12.Yo como jugador quiero que los dragones se dividan gerarquicamente. 
+12. Yo como jugador quiero que los dragones se dividan gerarquicamente. 
 
-10.Yo como jugador quiero que cuando se derribe un dragón, la oleada cambie de alineación. 
+13. Yo como jugador quiero que cuando se derribe un dragón, la oleada cambie de alineación. 
 
 14. Yo como jugador quiero que en todo momento poder ver la alineación de los dragones. 
 
