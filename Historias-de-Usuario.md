@@ -1,2 +1,2 @@
 1. Yo como jugador necesito manejar un personaje.
-2.
+2. Yo como jugador necesito que mi personaje sea un caballero que cabalga un grifo.
