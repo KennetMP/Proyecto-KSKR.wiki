@@ -1,1 +1,23 @@
-aSDLJHK
+
+Arbol AVL:
+El árbol AVL toma su nombre de las iniciales de los apellidos de sus inventores, Georgii Adelson-Velskii y Yevgeniy Landis. Lo dieron a conocer en la publicación de un artículo en 1962, («Un algoritmo para la organización de la información»).
+Los árboles AVL están siempre equilibrados de tal modo que para todos los nodos, la altura de la rama izquierda no difiere en más de una unidad de la altura de la rama derecha o viceversa. Gracias a esta forma de equilibrio (o balanceo), la complejidad de una búsqueda en uno de estos árboles se mantiene siempre en orden de complejidad O(log n). El factor de equilibrio puede ser almacenado directamente en cada nodo o ser computado a partir de las alturas de los subárboles.
+Para conseguir esta propiedad de equilibrio, la inserción y el borrado de los nodos se ha de realizar de una forma especial. Si al realizar una operación de inserción o borrado se rompe la condición de equilibrio, hay que realizar una serie de rotaciones de los nodos.
+Para efectos del proyecto el árbol AVL se implementó en la forma la cual se organizan los dragones dentro de la pantalla, estos aparecen como un árbol lo mejor balanceado posible, el árbol AVL se ordena por edades.
+
+Arbol B:
+La idea tras los árboles-B es que los nodos internos deben tener un número variable de nodos hijo dentro de un rango predefinido. Cuando se inserta o se elimina un dato de la estructura, la cantidad de nodos hijo varía dentro de un nodo. Para que siga manteniéndose el número de nodos dentro del rango predefinido, los nodos internos se juntan o se parten. Dado que se permite un rango variable de nodos hijo, los árboles-B no necesitan rebalancearse tan frecuentemente como los árboles binarios de búsqueda auto-balanceables.
+Para mostrar en la interfaz gráfica los dragones ordenados por nombre se utilizó esta estructura, esto con el fin de mostrar una cantidad considerable de elementos en un espacio un poco más reducido.
+
+Arbol Binario:
+Los árboles binarios son estructuras de datos muy similares a las listas doblemente enlazadas, en el sentido que tienen dos punteros que apuntan a otros elementos, pero no tienen una estructura lógica de tipo lineal o secuencial como aquellas, sino ramificada.  Tienen aspecto de árbol, de ahí su nombre.
+Un árbol binario es una estructura de datos no lineal en la que cada nodo puede apuntar a uno o máximo a dos nodos. También se suele dar una definición recursiva que indica que es una estructura compuesta por un dato y dos árboles. En pantalla se muestra un árbol binario donde cada padre tiene sus dos respectivos hijos, estos se ven ordenados por familias.
+
+Estructuras Lineales de java: 
+Proporciona matrices dinámicas en Java. Sin embargo, puede ser más lento que las matrices estándar, pero puede ser útil en programas donde se necesita mucha manipulación en la matriz. Esta estructura de datos se le dió uso cuando se debían ordenar a los dragones ya sea por edad, velocidad, familia o por nombre, esto con el fin de hacer el ordenamiento más rápido.
+
+Bibliografía:
+https://es.wikipedia.org/wiki/%C3%81rbol_AVL
+https://es.wikipedia.org/wiki/%C3%81rbol-B
+http://files.raxlazo.webnode.es/200000018-531fe541ab/Arbol%20B.pdf
+https://www.geeksforgeeks.org/arraylist-in-java/
