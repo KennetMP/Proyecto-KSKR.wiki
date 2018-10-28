@@ -2,11 +2,12 @@ Día 1.8 de octubre: Nos reunimos en residencias para comenzar con planificació
 
 Día 2.10 de octubre: Kevin y Kennet comienzan a trabajar en la Wiki y el Project Mannager y subiendo la descripción del problema, información extra, historias de usuarios, actualización de la bitácora, descomposición de historias de usuario, distribución de historias de usuarios por criticidad y secuencia, lista de  features, asignación de tareas a cada miembro del equipo. 
 
-Día 3.
-Día 4.
-Día 5.
-Día 6.
-Día 7.
-Día 8.
-Día 9.
-Día 10.
+Día 3.11 de octubre:Enviamos la tarea corta al profesor para enfocarnos 100% al proyecto.
+Día 4. 15 de octubre: Nos reunimos para empezar a trabajar en conjunto, se realizó un adelanto en la parte de cliente con interfaz y el uso de sprites, se investigó sobre la rest api, también se inestigó sobre el logger.
+Día 5.21 de octubre:Seguimos con la parte de interfaz gráfica,se hicieron pruebas con colisiones y daños de balas, también se sigue con la rest api realizando diferentes pruebas al implementarla.
+Día 6.22 de octubre:Se termina de implementar la rest api, concluyendo utilizar apache tomcat para una mejor eficiencia al ejecutarse y la facilidad que ofrece netbeans al  contener ese plugins para generación de servicios web ejecutables desde el mismo Ide, lo cual nos pareció mejor que el solicitado por la especificación, además en la investigación no se encontró mucha información de liberty lo cual influyo en la selección de apache tomcat, también se sigue la parte de cliente para el mejor funcionamiento.
+Día 7.23 de octubre:Se implementó  el arduino y se configuró con java para la serialización, se conectaron las computadoras a la rest api, se trabajó la graficación del árbol B, panel de información, el click para información de los dragones desplegados.
+Día 8.25 de octubre: Adaptamos ,los algoritmos de ordenamiento al juego gráficamente conectados por la rest api.   
+Día 9.26 de octubre: se termino de conectar bien la parte grafica , algoritmos de ordenamientos y la rest Api, y se terminó de actualizar la documentación.
+Día 10.27 de octubre : Se unió el arduino con el juego para la movilización del grifo, ademas se siguen haciendo diferentes pruebas para encontrar bugs.
+Día 11. 27 de octubre: Se revisa el proyecto en general con la especificación para ver los puntos claves y tener todo finalizado, se sube la ultima actualización y se termina documentación a github.
