@@ -1,5 +1,6 @@
 Bienvenidos al segundo proyecto de Algoritmos y Estructuras de Datos 1. En este repositorio se va a estar trabajando en un proyecto llamado Game Of Sorts. Los integrantes de este proyecto son Kevin Acevedo, Kennet Mora, Saymon Astua y Ronny Santamaria. Se va a estar trabajando en el lenguaje de programacion Java.
-														                                                Estructuras de datos utilizadas
+
+Estructuras de datos utilizadas
 
 Arbol AVL:
 El árbol AVL toma su nombre de las iniciales de los apellidos de sus inventores, Georgii Adelson-Velskii y Yevgeniy Landis. Lo dieron a conocer en la publicación de un artículo en 1962, («Un algoritmo para la organización de la información»).
@@ -18,6 +19,7 @@ Un árbol binario es una estructura de datos no lineal en la que cada nodo puede
 Estructuras Lineales de java: 
 Proporciona matrices dinámicas en Java. Sin embargo, puede ser más lento que las matrices estándar, pero puede ser útil en programas donde se necesita mucha manipulación en la matriz. Esta estructura de datos se le dió uso cuando se debían ordenar a los dragones ya sea por edad, velocidad, familia o por nombre, esto con el fin de hacer el ordenamiento más rápido.
 															                                           Algoritmos de ordenamiento
+
 Insertion Sort:
 Este es uno de los métodos más sencillos. En el Isertion Sort el primer elemento de la matriz se considera "ordenado", incluso si se trata de una matriz o un arreglo desordenado. En este algoritmo cada elemento se verifica con los anteriores, lo que resulta en una lista de salida ordenada en crecimiento. Con cada iteración, el algoritmo de clasificación elimina un elemento a la vez y encuentra la ubicación adecuada dentro de la matriz o el arreglo en la parte "ordenada"  y lo inserta allí. Las iteraciones continúan hasta que toda la matriz está ordenada. 
 Se le envía en los parámetros de la función las velocidades de recarga de fuego de los dragones, este algoritmo lo ordena del más rápido al más lento o viceversa, el algoritmo lo ordena de forma ascendente o descendente de forma aleatoria.
