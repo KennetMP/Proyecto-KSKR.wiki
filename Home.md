@@ -18,7 +18,8 @@ Un árbol binario es una estructura de datos no lineal en la que cada nodo puede
 
 Estructuras Lineales de java: 
 Proporciona matrices dinámicas en Java. Sin embargo, puede ser más lento que las matrices estándar, pero puede ser útil en programas donde se necesita mucha manipulación en la matriz. Esta estructura de datos se le dió uso cuando se debían ordenar a los dragones ya sea por edad, velocidad, familia o por nombre, esto con el fin de hacer el ordenamiento más rápido.
-															                                           Algoritmos de ordenamiento
+
+Algoritmos de ordenamiento
 
 Insertion Sort:
 Este es uno de los métodos más sencillos. En el Isertion Sort el primer elemento de la matriz se considera "ordenado", incluso si se trata de una matriz o un arreglo desordenado. En este algoritmo cada elemento se verifica con los anteriores, lo que resulta en una lista de salida ordenada en crecimiento. Con cada iteración, el algoritmo de clasificación elimina un elemento a la vez y encuentra la ubicación adecuada dentro de la matriz o el arreglo en la parte "ordenada"  y lo inserta allí. Las iteraciones continúan hasta que toda la matriz está ordenada. 
