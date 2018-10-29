@@ -23,9 +23,11 @@ A este algoritmo se le envía en los parámetros la edad de los dragones que est
 
 ## AsignarPos:
 Dentro de esta clase se encuentran dos métodos:
-### lineal: Lo que hace este algoritmo es recibir un ArrayList con elementos tipo molde, el cual la recorre asignándoles posiciones en "x" y "y" a cada elemento de la lista, para posteriormente graficar los dragones en pantalla. El fin de este método es representar graficamente un arreglo por medio de columnas 
+### lineal: 
+Lo que hace este algoritmo es recibir un ArrayList con elementos tipo molde, el cual la recorre asignándoles posiciones en "x" y "y" a cada elemento de la lista, para posteriormente graficar los dragones en pantalla. El fin de este método es representar gráficamente un arreglo por medio de columnas 
 
-### jerarquicas: lo que hace este algoritmo es recibir un ArrayList con elementos tipo molde, el cual la recorre asignándoles posiciones en "x" y "y" a cada elemento de la lista, para posteriormente graficar los dragones en pantalla. El fin de este método es representar gráficamente una estructura jerárquica por a manera de una pirámide o árbol inclinado.
+### jerárquicas: 
+Lo que hace este algoritmo es recibir un ArrayList con elementos tipo molde, el cual la recorre asignándoles posiciones en "x" y "y" a cada elemento de la lista, para posteriormente graficar los dragones en pantalla. El fin de este método es representar gráficamente una estructura jerárquica por a manera de una pirámide o árbol inclinado.
 
 Bibliografía:
 http://ict.udlap.mx/people/ingrid/Clases/IS211/Ordenar.html
