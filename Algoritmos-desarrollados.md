@@ -29,6 +29,16 @@ Lo que hace este algoritmo es recibir un ArrayList con elementos tipo molde, el 
 ### jerárquicas: 
 Lo que hace este algoritmo es recibir un ArrayList con elementos tipo molde, el cual la recorre asignándoles posiciones en "x" y "y" a cada elemento de la lista, para posteriormente graficar los dragones en pantalla. El fin de este método es representar gráficamente una estructura jerárquica por a manera de una pirámide o árbol inclinado.
 
+***
+Rest Items:
+Esta clase es la encargada de hacer todo lo relacionado con la obtención y edición de datos de la Rest Api, mediante dos métodos principalmente:
+### GET:
+Este método lo que hace es retornar los elementos clase molde que contiene la Rest Api, esto mediante un archivo xml
+### POST:
+Este método se encarga de editar la lista de elementos clase moldes y realizando operaciones sobre estos elementos.
+
+***
+
 Bibliografía:
 http://ict.udlap.mx/people/ingrid/Clases/IS211/Ordenar.html
 https://es.wikipedia.org/wiki/Quicksort
