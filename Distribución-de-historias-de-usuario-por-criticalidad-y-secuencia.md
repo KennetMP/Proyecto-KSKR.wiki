@@ -1,1 +1,1 @@
-# Distribución de historias de usuario por criticalidad y secuencia
+![Criticalidad](https://github.com/KennetMP/Proyecto-KSKR/blob/master/Criticalidad-2%20(1).jpg)# Distribución de historias de usuario por criticalidad y secuencia
