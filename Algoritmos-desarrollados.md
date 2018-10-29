@@ -30,7 +30,7 @@ Lo que hace este algoritmo es recibir un ArrayList con elementos tipo molde, el 
 Lo que hace este algoritmo es recibir un ArrayList con elementos tipo molde, el cual la recorre asignándoles posiciones en "x" y "y" a cada elemento de la lista, para posteriormente graficar los dragones en pantalla. El fin de este método es representar gráficamente una estructura jerárquica por a manera de una pirámide o árbol inclinado.
 
 ***
-Rest Items:
+## Rest Items:
 Esta clase es la encargada de hacer todo lo relacionado con la obtención y edición de datos de la Rest Api, mediante dos métodos principalmente:
 ### GET:
 Este método lo que hace es retornar los elementos clase molde que contiene la Rest Api, esto mediante un archivo xml
