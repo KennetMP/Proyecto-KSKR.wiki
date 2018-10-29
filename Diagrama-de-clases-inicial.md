@@ -1,0 +1,1 @@
+![](https://github.com/KennetMP/Proyecto-KSKR/blob/master/Diagram%20GoS.png)
