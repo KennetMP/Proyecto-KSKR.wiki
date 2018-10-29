@@ -1,7 +1,7 @@
 
 ## Insertion Sort:
-Este es uno de los métodos más sencillos. En el Isertion Sort el primer elemento de la matriz se considera "ordenado", incluso si se trata de una matriz o un arreglo desordenado. En este algoritmo cada elemento se verifica con los anteriores, lo que resulta en una lista de salida ordenada en crecimiento. Con cada iteración, el algoritmo de clasificación elimina un elemento a la vez y encuentra la ubicación adecuada dentro de la matriz o el arreglo en la parte "ordenada"  y lo inserta allí. Las iteraciones continúan hasta que toda la matriz está ordenada. 
-Se le envía en los parámetros de la función las velocidades de recarga de fuego de los dragones, este algoritmo lo ordena del más rápido al más lento o viceversa, el algoritmo lo ordena de forma ascendente o descendente de forma aleatoria.
+Este es uno de los métodos más sencillos. En el Isertion Sort el primer elemento de la lista se considera "ordenado", incluso si se trata de una lista o un arreglo desordenado. En este algoritmo cada elemento se verifica con los anteriores, lo que resulta en una lista de salida ordenada en crecimiento. Con cada iteración, el algoritmo de clasificación elimina un elemento a la vez y encuentra la ubicación adecuada dentro de la lista o el arreglo en la parte "ordenada"  y lo inserta allí. Las iteraciones continúan hasta que toda la lista está ordenada. 
+Se le envía en los parámetros de la función un arraylist de los dragones, este algoritmo lo ordena del más rápido al más lento o viceversa, el algoritmo lo ordena de forma ascendente o descendente de forma aleatoria.
 
 ***
 
