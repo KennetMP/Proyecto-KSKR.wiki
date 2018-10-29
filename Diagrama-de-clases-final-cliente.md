@@ -1,1 +1,1 @@
-jol
+![](https://github.com/KennetMP/Proyecto-KSKR/blob/master/diagrama%20final.png)
