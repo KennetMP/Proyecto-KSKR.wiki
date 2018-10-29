@@ -14,7 +14,7 @@ Los árboles binarios son estructuras de datos muy similares a las listas doblem
 Un árbol binario es una estructura de datos no lineal en la que cada nodo puede apuntar a uno o máximo a dos nodos. También se suele dar una definición recursiva que indica que es una estructura compuesta por un dato y dos árboles. En pantalla se muestra un árbol binario donde cada padre tiene sus dos respectivos hijos, estos se ven ordenados por familias.
 
 Estructuras Lineales de java: 
-Proporciona matrices dinámicas en Java. Sin embargo, puede ser más lento que las matrices estándar, pero puede ser útil en programas donde se necesita mucha manipulación en la matriz. Esta estructura de datos se le dió uso cuando se debían ordenar a los dragones ya sea por edad, velocidad, familia o por nombre, esto con el fin de hacer el ordenamiento más rápido.
+Proporciona lista dinámicas en Java. Sin embargo, puede ser más lento que las lista estándar, pero puede ser útil en programas donde se necesita mucha manipulación en la lista . Esta estructura de datos se le dio uso para el manejo de las diferentes grupos de datos como por ejemplo con los dragones(ordenarlos por diferentes atributos), sprites(diferentes grupos de imágenes, ejemplo;dragones,balas,grifo)y las colisiones para evitar trabajar dato por dato sino se utilizan ciclos para evaluar cada dato y ejecutar sus funciones para un mejor funcionamiento.
 
 Bibliografía:
 https://es.wikipedia.org/wiki/%C3%81rbol_AVL
