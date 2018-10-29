@@ -31,7 +31,7 @@ Lo que hace este algoritmo es recibir un ArrayList con elementos tipo molde, el 
 
 ***
 ## Rest Items:
-Esta clase es la encargada de hacer todo lo relacionado con la obtención y edición de datos de la Rest Api, mediante dos métodos principalmente:
+Esta clase es la encargada de hacer todo lo relacionado con la obtención y edición de datos de la Rest Api, se implemento con  Apache tomcat por el motivo a que desarrollamos todo el proyecto en netbeans el cual ya tiene el plugins de apache y genera el código básico para trabajarlos, también la información que hay en Internet sobre liberty es poca lo cual ocasiono un conflicto y la mejor forma de resolverlo es buscar un modelo similar con eficiencia y estructura similar que es apache, mediante dos métodos principalmente:
 ### GET:
 Este método lo que hace es retornar los elementos clase molde que contiene la Rest Api, esto mediante un archivo xml
 ### POST:
