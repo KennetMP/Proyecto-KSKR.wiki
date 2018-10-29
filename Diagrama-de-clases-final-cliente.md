@@ -1,1 +1,1 @@
-![](https://github.com/KennetMP/Proyecto-KSKR/blob/master/diagrama%20final.png)
+![](https://github.com/KennetMP/Proyecto-KSKR/blob/master/diagrama%20final%202.png)
