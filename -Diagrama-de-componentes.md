@@ -1,0 +1,1 @@
+https://github.com/KennetMP/Proyecto-KSKR/blob/master/DiagramaComponentes.png
