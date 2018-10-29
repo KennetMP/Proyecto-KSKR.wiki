@@ -6,18 +6,19 @@ Se le envía en los parámetros de la función un arraylist de los dragones, est
 ***
 
 ## Quick Sort:
-Es un método de ordenamiento recursivo y en lenguajes en dónde no se permite la recursividad esto puede causar un retraso significativo en la ejecución del quicksort. Su tiempo de ejecución es de n log2(n) en promedio. El algoritmo trabaja de la siguiente forma:
+Este algoritmo ordena un ArrayList que contiene elementos de tipo dragón, los dragones se ordenan de acuerdo a su atributo edad.
+Es un método de ordenamiento recursivo . Su tiempo de ejecución es de n log2(n) en promedio. El algoritmo trabaja de la siguiente forma:
 Elegir un elemento de la lista de elementos a ordenar, al que llamaremos pivote.
 Resituar los demás elementos de la lista a cada lado del pivote, de manera que a un lado queden todos los menores que él, y al otro los mayores. Los elementos iguales al pivote pueden ser colocados tanto a su derecha como a su izquierda, dependiendo de la implementación deseada. En este momento, el pivote ocupa exactamente el lugar que le corresponderá en la lista ordenada.
 La lista queda separada en dos sublistas, una formada por los elementos a la izquierda del pivote, y otra por los elementos a su derecha.
 Repetir este proceso de forma recursiva para cada sublista mientras éstas contengan más de un elemento. Una vez terminado este proceso todos los elementos estarán ordenados.
-El algoritmo QuickSort recibe en los parámetros para ordenar las edades de los dragones y este la ordena de forma ascendente o descendente de manera aleatoria luego de ejecutarse la cantidad de veces necesarias para que este ordene la lista se muestran en pantalla según como se hayan ordenado.
+
 
 ***
 
 ## Selection Sort:
-El método de ordenamiento por selección consiste en encontrar el menor de todos los elementos del arreglo e intercambiarlo con el que está en la primera posición. Luego el segundo mas pequeño, y así sucesivamente hasta ordenar todo el arreglo. 
-A este algoritmo se le envía en los parámetros la edad de los dragones que están presentes en la pantalla y este los ordena de forma aleatoria de mayor a menor o de menor a mayor.
+El método de ordenamiento por selección consiste en encontrar el menor de todos los elementos del arreglo e intercambiarlo con el que está en la primera posición. Luego el segundo más pequeño, y así sucesivamente hasta ordenar todo el arreglo. 
+Este algoritmo recorre un ArrayList en el cual se encuentran elementos de tipo dragón y los ubica en una posición de tal manera, que se ordena ascendente o decendentemente  a cada uno de los dragones según su atributo edad que tienen.
 
 ***
 
